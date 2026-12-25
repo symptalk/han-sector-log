@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0D10">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="HAN SECTOR LOG — 미국 8개 섹터 ETF의 일간 등락과 그 이유를 매일 기록하는 타임라인.">
+  <title>HAN SECTOR LOG · 섹터 등락 이유 기록기</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B0D10'/%3E%3Crect x='1' y='1' width='30' height='30' rx='6.5' fill='none' stroke='%232A3340'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='13' font-weight='700' fill='%233DDC97' text-anchor='middle'%3EHS%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/pretendard-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ───────────────────────────── TOP BAR ───────────────────────────── -->
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="brand">
+      <span class="brand-mark num" aria-hidden="true">HS</span>
+      <span class="brand-text">
+        <span class="brand-name">HAN SECTOR LOG</span>
+        <span class="brand-sub">섹터 등락 이유 기록기 · 매일 07:10 KST 자동 갱신</span>
+      </span>
+    </div>
+    <div class="topbar-right">
+      <a class="btn btn-ghost btn-sm" href="https://symptalk.github.io/han-research/" target="_blank" rel="noopener noreferrer" aria-label="HAN RESEARCH로 이동">HAN RESEARCH ↗</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ───────────────────────────── HERO · 오늘의 섹터 움직임 ───────────────────────────── -->
+  <section class="hero" id="hero" aria-label="오늘의 섹터 움직임">
+    <div class="hero-cell hero-date">
+      <div class="eyebrow">기준 세션 <span class="eyebrow-tag">미장 마감</span></div>
+      <div class="hero-date-main num" id="heroDate">—</div>
+      <div class="hero-sub" id="heroDateSub">데이터 불러오는 중…</div>
+    </div>
+    <div class="hero-cell hero-up">
+      <div class="eyebrow">최강 상승 섹터 <span class="eyebrow-tag up">▲</span></div>
+      <div class="hero-move" id="heroTop"><span class="hero-move-name">—</span></div>
+      <div class="hero-sub" id="heroTopSub">—</div>
+    </div>
+    <div class="hero-cell hero-down">
+      <div class="eyebrow">최약 하락 섹터 <span class="eyebrow-tag down">▼</span></div>
+      <div class="hero-move" id="heroBottom"><span class="hero-move-name">—</span></div>
+      <div class="hero-sub" id="heroBottomSub">—</div>
+    </div>
+    <div class="hero-cell hero-log">
+      <div class="eyebrow">누적 기록 <span class="eyebrow-tag">타임라인</span></div>
+      <div class="hero-log-line">
+        <span class="hero-num num" id="heroTotal">0</span><span class="hero-unit">건</span>
+      </div>
+      <div class="hero-sub" id="heroLogSub">—</div>
+    </div>
+  </section>
+
+  <div class="load-error" id="loadError" hidden role="alert">
+    <span>데이터를 불러오지 못했어요.</span>
+    <button class="btn btn-sm" id="retryLoad" type="button">다시 시도</button>
+  </div>
+
+  <!-- ───────────────────────────── SECTOR GRID ───────────────────────────── -->
+  <section class="sec" aria-labelledby="gridTitle">
+    <div class="sec-head">
+      <h2 id="gridTitle">오늘의 섹터 그리드 <span class="h2-sub">최근 종가 · 1D / 5D / YTD · 20거래일 스파크라인</span></h2>
+      <div class="chips" id="gridChips" role="group" aria-label="그리드 필터">
+        <button class="chip active" data-filter="all" type="button" aria-pressed="true">전체</button>
+        <button class="chip" data-filter="up" type="button" aria-pressed="false">상승 ▲</button>
+        <button class="chip" data-filter="down" type="button" aria-pressed="false">하락 ▼</button>
+        <button class="chip" data-filter="big" type="button" aria-pressed="false">큰 변동 ±1.5%↑</button>
+      </div>
+    </div>
+    <div class="grid" id="sectorGrid" aria-live="polite"></div>
+    <div class="empty" id="gridEmpty" hidden>조건에 맞는 섹터가 없어요. 필터를 바꿔 보세요.</div>
+  </section>
+
+  <!-- ───────────────────────────── HISTORY TIMELINE ───────────────────────────── -->
+  <section class="sec" id="timelineSec" aria-labelledby="tlTitle">
+    <div class="sec-head">
+      <h2 id="tlTitle">등락 이유 타임라인 <span class="h2-sub">큰 변동(±1.5%) 전부 + 조용한 날은 상·하위 한 쌍</span></h2>
+      <div class="tl-tools">
+        <button class="btn btn-ghost btn-sm" id="exportNotes" type="button">메모 내보내기</button>
+        <button class="btn btn-ghost btn-sm" id="importNotes" type="button">메모 가져오기</button>
+        <input type="file" id="importNotesFile" accept="application/json,.json" hidden>
+      </div>
+    </div>
+
+    <div class="tl-controls">
+      <label class="ctrl-field">
+        <span class="ctrl-label">섹터</span>
+        <select id="tlSector" aria-label="섹터 필터"></select>
+      </label>
+      <div class="chips" id="tlDirChips" role="group" aria-label="방향 필터">
+        <button class="chip active" data-dir="all" type="button" aria-pressed="true">전체</button>
+        <button class="chip" data-dir="up" type="button" aria-pressed="false">상승 ▲</button>
+        <button class="chip" data-dir="down" type="button" aria-pressed="false">하락 ▼</button>
+      </div>
+      <label class="ctrl-field ctrl-search">
+        <span class="sr-only">검색</span>
+        <input id="tlSearch" type="search" placeholder="섹터 · 이유 · 헤드라인 · 내 메모 검색" autocomplete="off">
+      </label>
+    </div>
+
+    <div class="tl-summary" id="tlSummary" aria-live="polite"></div>
+    <div class="tl-list" id="timeline"></div>
+    <div class="empty" id="tlEmpty" hidden>조건에 맞는 기록이 없어요. 필터나 검색어를 바꿔 보세요.</div>
+    <div class="tl-more"><button class="btn" id="tlMore" type="button" hidden>더 보기</button></div>
+  </section>
+
+  <footer class="foot">
+    <p>HAN SECTOR LOG · 시세: Yahoo Finance(yfinance) 종가 · 이유: 뉴스 헤드라인 규칙 기반 분류 <span id="footUpdated"></span></p>
+    <p>뉴스가 수집되지 않은 과거일은 가격 변동만 기록하며 이유를 지어내지 않습니다. 투자 조언이 아닌 개인 기록 도구입니다. 내 메모는 이 브라우저(localStorage)에만 저장됩니다.</p>
+  </footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

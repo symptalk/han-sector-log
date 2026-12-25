@@ -1,0 +1,508 @@
+{
+ "schema": "han-sector-log/sectors@1",
+ "as_of": "2026-12-24",
+ "as_of_kr": "2026-12-24 (목)",
+ "generated_at": "2026-12-25T15:21:40Z",
+ "generated_at_kr": "2026-12-26 00:21 KST",
+ "source": "Yahoo Finance (yfinance) 종가 · 뉴스 헤드라인 규칙 기반 분류",
+ "threshold_pct": 1.5,
+ "top": {
+  "ticker": "XLF",
+  "name": "금융",
+  "chg1d": 1.04
+ },
+ "bottom": {
+  "ticker": "SMH",
+  "name": "반도체 / AI",
+  "chg1d": -0.67
+ },
+ "sectors": [
+  {
+   "id": "spy",
+   "name": "S&P 500",
+   "sub": "시장 기준",
+   "ticker": "SPY",
+   "last": 740.23,
+   "chg1d": 0.79,
+   "chg5d": 2.93,
+   "ytd": 8.55,
+   "spark": [
+    728.32,
+    732.92,
+    739.05,
+    738.86,
+    739.18,
+    728.08,
+    721.14,
+    724.36,
+    724.75,
+    703.5,
+    705.29,
+    697.43,
+    688.57,
+    696.15,
+    719.14,
+    727.39,
+    731.48,
+    728.7,
+    734.44,
+    740.23
+   ],
+   "spark_start": "2026-11-27",
+   "spark_end": "2026-12-24",
+   "significant": false,
+   "category": "수급/차익실현",
+   "reason": "상승 — 수급·차익실현 흐름: \"Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week\"",
+   "sources": [
+    {
+     "title": "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132645997.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-24T13:26:45Z"
+    },
+    {
+     "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+     "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+     "publisher": "Stocktwits",
+     "published": "2026-12-24T23:48:01Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "news_count": 19,
+   "constituents": [
+    "NVDA",
+    "MSFT",
+    "AAPL",
+    "GOOGL",
+    "AMZN",
+    "META"
+   ]
+  },
+  {
+   "id": "xlk",
+   "name": "빅테크",
+   "sub": "성장 · M7",
+   "ticker": "XLK",
+   "last": 167.56,
+   "chg1d": 0.45,
+   "chg5d": 1.26,
+   "ytd": 16.39,
+   "spark": [
+    160.15,
+    161.85,
+    165.54,
+    164.07,
+    167.09,
+    160.81,
+    157.23,
+    159.55,
+    160.87,
+    154.2,
+    156.07,
+    153.19,
+    152.0,
+    156.54,
+    165.48,
+    168.27,
+    168.59,
+    164.74,
+    166.81,
+    167.56
+   ],
+   "spark_start": "2026-11-27",
+   "spark_end": "2026-12-24",
+   "significant": false,
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Sector Update: Tech Stocks Mixed Thursday Afternoon\"",
+   "sources": [
+    {
+     "title": "Sector Update: Tech Stocks Mixed Thursday Afternoon",
+     "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-mixed-thursday-165842504.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-24T16:58:42Z"
+    },
+    {
+     "title": "Sector Update: Tech Stocks Mixed Wednesday Afternoon",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-mixed-wednesday-183524612.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-23T18:35:24Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "news_count": 28,
+   "constituents": [
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "AVGO",
+    "GOOGL",
+    "META",
+    "AMZN",
+    "TSLA",
+    "PLTR"
+   ]
+  },
+  {
+   "id": "smh",
+   "name": "반도체 / AI",
+   "sub": "칩 · AI 인프라",
+   "ticker": "SMH",
+   "last": 448.65,
+   "chg1d": -0.67,
+   "chg5d": -4.19,
+   "ytd": 24.58,
+   "spark": [
+    440.06,
+    449.22,
+    467.13,
+    455.42,
+    469.17,
+    440.79,
+    423.32,
+    422.91,
+    435.76,
+    413.49,
+    427.03,
+    414.88,
+    409.58,
+    432.29,
+    468.28,
+    470.61,
+    465.93,
+    443.85,
+    451.68,
+    448.65
+   ],
+   "spark_start": "2026-11-27",
+   "spark_end": "2026-12-24",
+   "significant": false,
+   "category": "정책/관세",
+   "reason": "하락 — 정책·관세 헤드라인 영향: \"Explainer-Here's what's in the China chip curbs bill Trump will sign\"",
+   "sources": [
+    {
+     "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
+     "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
+     "publisher": "Reuters",
+     "published": "2026-12-24T21:48:42Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "news_count": 28,
+   "constituents": [
+    "NVDA",
+    "TSM",
+    "AVGO",
+    "AMD",
+    "ASML",
+    "MU",
+    "AMAT",
+    "LRCX"
+   ]
+  },
+  {
+   "id": "xlf",
+   "name": "금융",
+   "sub": "은행 · 브로커",
+   "ticker": "XLF",
+   "last": 56.1,
+   "chg1d": 1.04,
+   "chg5d": 3.41,
+   "ytd": 2.43,
+   "spark": [
+    57.16,
+    56.87,
+    56.84,
+    57.21,
+    56.6,
+    56.45,
+    56.25,
+    56.37,
+    56.2,
+    54.67,
+    54.31,
+    53.66,
+    52.81,
+    53.17,
+    54.25,
+    54.91,
+    54.95,
+    55.25,
+    55.52,
+    56.1
+   ],
+   "spark_start": "2026-11-27",
+   "spark_end": "2026-12-24",
+   "significant": false,
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Sector Update: Financial Stocks Rise in Afternoon Trading\"",
+   "sources": [
+    {
+     "title": "Sector Update: Financial Stocks Rise in Afternoon Trading",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-rise-afternoon-174238033.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-24T17:42:38Z"
+    },
+    {
+     "title": "Exchange-Traded Funds Higher as US Equities Rise Ahead of Holiday Weekend",
+     "url": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-higher-us-171208951.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-24T17:12:08Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "news_count": 26,
+   "constituents": [
+    "JPM",
+    "BAC",
+    "GS",
+    "WFC",
+    "C",
+    "BRK-B",
+    "MS"
+   ]
+  },
+  {
+   "id": "xlv",
+   "name": "헬스케어 / 제약",
+   "sub": "빅파마",
+   "ticker": "XLV",
+   "last": 181.48,
+   "chg1d": 0.96,
+   "chg5d": 2.07,
+   "ytd": 17.24,
+   "spark": [
+    184.2,
+    183.3,
+    180.79,
+    183.84,
+    182.52,
+    185.38,
+    185.34,
+    185.1,
+    183.81,
+    179.64,
+    179.46,
+    178.4,
+    175.89,
+    176.34,
+    177.8,
+    178.04,
+    178.06,
+    178.54,
+    179.76,
+    181.48
+   ],
+   "spark_start": "2026-11-27",
+   "spark_end": "2026-12-24",
+   "significant": false,
+   "category": "신약/임상",
+   "reason": "상승 — 임상·FDA 뉴스 반영: \"VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug Deal Cools Tak…\"",
+   "sources": [
+    {
+     "title": "VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug Deal Cools Takeover Talk",
+     "url": "https://stocktwits.com/news-articles/markets/equity/vktx-gpcr-mbx-stocks-drop-this-christmas-week-as-abb-vie-raynovent-obesity-drug-deal-cools-takeover-talk/cNdldpERaJr",
+     "publisher": "Stocktwits",
+     "published": "2026-12-24T20:44:50Z"
+    },
+    {
+     "title": "Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline",
+     "url": "https://stocktwits.com/news-articles/markets/equity/beyond-obesity-how-eli-lilly-30-b-plus-acquisition-spree-is-reshaping-its-drug-pipeline/cNdlRLzRaJ8",
+     "publisher": "Stocktwits",
+     "published": "2026-12-24T18:03:19Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "news_count": 27,
+   "constituents": [
+    "LLY",
+    "UNH",
+    "JNJ",
+    "ABBV",
+    "MRK",
+    "PFE",
+    "TMO"
+   ]
+  },
+  {
+   "id": "xbi",
+   "name": "바이오",
+   "sub": "혁신제약 · 바이오텍",
+   "ticker": "XBI",
+   "last": 157.14,
+   "chg1d": 0.0,
+   "chg5d": -2.11,
+   "ytd": 28.88,
+   "spark": [
+    158.5,
+    160.26,
+    160.36,
+    164.29,
+    164.62,
+    164.49,
+    161.6,
+    157.57,
+    160.52,
+    156.48,
+    156.33,
+    155.89,
+    155.01,
+    156.5,
+    160.52,
+    158.43,
+    158.12,
+    155.5,
+    157.14,
+    157.14
+   ],
+   "spark_start": "2026-11-27",
+   "spark_end": "2026-12-24",
+   "significant": false,
+   "category": "신약/임상",
+   "reason": "보합 — 임상·FDA 뉴스 반영: \"Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine\"",
+   "sources": [
+    {
+     "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+     "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+     "publisher": "BioPharma Dive",
+     "published": "2026-12-23T12:42:00Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "news_count": 25,
+   "constituents": [
+    "MRNA",
+    "VRTX",
+    "REGN",
+    "GILD",
+    "AMGN",
+    "ALNY",
+    "BIIB",
+    "INSM"
+   ]
+  },
+  {
+   "id": "xlp",
+   "name": "소비재",
+   "sub": "필수소비재",
+   "ticker": "XLP",
+   "last": 89.01,
+   "chg1d": 0.72,
+   "chg5d": 1.12,
+   "ytd": 14.59,
+   "spark": [
+    92.68,
+    91.21,
+    90.52,
+    91.67,
+    91.7,
+    92.62,
+    92.45,
+    91.98,
+    91.39,
+    89.91,
+    89.28,
+    89.05,
+    87.9,
+    87.72,
+    88.02,
+    89.14,
+    87.26,
+    87.96,
+    88.37,
+    89.01
+   ],
+   "spark_start": "2026-11-27",
+   "spark_end": "2026-12-24",
+   "significant": false,
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Amazon, Walmart, Netflix forced to drop endless AI customer calls\"",
+   "sources": [
+    {
+     "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
+     "url": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot",
+     "publisher": "TheStreet",
+     "published": "2026-12-25T00:00:00Z"
+    },
+    {
+     "title": "Sector Update: Consumer Stocks Higher in Afternoon Trading",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-higher-afternoon-171522584.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-24T17:15:22Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "news_count": 24,
+   "constituents": [
+    "PG",
+    "KO",
+    "PEP",
+    "WMT",
+    "COST",
+    "MDLZ",
+    "PM"
+   ]
+  },
+  {
+   "id": "xle",
+   "name": "산업 / 에너지",
+   "sub": "오일 · 산업재",
+   "ticker": "XLE",
+   "last": 62.08,
+   "chg1d": 0.88,
+   "chg5d": 5.78,
+   "ytd": 38.85,
+   "spark": [
+    61.67,
+    62.22,
+    63.09,
+    63.64,
+    62.83,
+    62.91,
+    62.49,
+    62.66,
+    62.82,
+    61.79,
+    58.82,
+    58.28,
+    56.96,
+    57.19,
+    58.69,
+    60.05,
+    60.55,
+    61.45,
+    61.54,
+    62.08
+   ],
+   "spark_start": "2026-11-27",
+   "spark_end": "2026-12-24",
+   "significant": false,
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Sector Update: Energy Stocks Rise Thursday Afternoon\"",
+   "sources": [
+    {
+     "title": "Sector Update: Energy Stocks Rise Thursday Afternoon",
+     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-thursday-173518526.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-24T17:35:18Z"
+    },
+    {
+     "title": "Sector Update: Energy Stocks Mostly Lower Pre-Bell Thursday",
+     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-lower-141834286.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-24T14:18:34Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "news_count": 24,
+   "constituents": [
+    "XOM",
+    "CVX",
+    "COP",
+    "SLB",
+    "EOG",
+    "GE",
+    "CAT"
+   ]
+  }
+ ]
+}
