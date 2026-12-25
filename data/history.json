@@ -1,6 +1,6 @@
 {
  "schema": "han-sector-log/history@1",
- "updated_at": "2026-12-25T15:21:40Z",
+ "updated_at": "2026-12-25T15:35:31Z",
  "as_of": "2026-12-24",
  "threshold_pct": 1.5,
  "stats": {

@@ -2,8 +2,8 @@
  "schema": "han-sector-log/sectors@1",
  "as_of": "2026-12-24",
  "as_of_kr": "2026-12-24 (목)",
- "generated_at": "2026-12-25T15:21:40Z",
- "generated_at_kr": "2026-12-26 00:21 KST",
+ "generated_at": "2026-12-25T15:35:31Z",
+ "generated_at_kr": "2026-12-26 00:35 KST",
  "source": "Yahoo Finance (yfinance) 종가 · 뉴스 헤드라인 규칙 기반 분류",
  "threshold_pct": 1.5,
  "top": {
@@ -68,7 +68,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 19,
+   "news_count": 18,
    "constituents": [
     "NVDA",
     "MSFT",
@@ -129,7 +129,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 28,
+   "news_count": 27,
    "constituents": [
     "AAPL",
     "MSFT",
@@ -187,7 +187,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 28,
+   "news_count": 27,
    "constituents": [
     "NVDA",
     "TSM",
@@ -250,7 +250,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 26,
+   "news_count": 25,
    "constituents": [
     "JPM",
     "BAC",
