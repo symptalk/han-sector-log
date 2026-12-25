@@ -1,0 +1,42 @@
+name: Update sector log
+on:
+  schedule:
+    # 22:10 UTC daily = 07:10 KST — after the US market close, 10 min after HAN RESEARCH
+    - cron: '10 22 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-sectors
+  cancel-in-progress: false
+jobs:
+  update-sectors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install yfinance
+        run: pip install --upgrade pip yfinance
+      - name: Fetch sector moves & reasons
+        env:
+          # Optional — add a repository secret named GEMINI_API_KEY to refine the
+          # headline classification with gemini-2.5-flash. Without it the rule-based
+          # classifier runs cleanly (zero API keys required).
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/update_sectors.py
+      - name: Commit & push data if changed
+        run: |
+          git config user.name "HAN SECTOR LOG Bot"
+          git config user.email "noreply@users.noreply.github.com"
+          if git diff --quiet -- data/sectors.json data/history.json; then
+            echo "data unchanged — nothing to commit"
+            exit 0
+          fi
+          git add data/sectors.json data/history.json
+          git commit -m "chore(data): daily sector log auto-update ($(date -u +%Y-%m-%d))"
+          git push
