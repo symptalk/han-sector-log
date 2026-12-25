@@ -2,8 +2,8 @@
  "schema": "han-sector-log/sectors@1",
  "as_of": "2026-12-24",
  "as_of_kr": "2026-12-24 (목)",
- "generated_at": "2026-12-25T15:35:31Z",
- "generated_at_kr": "2026-12-26 00:35 KST",
+ "generated_at": "2026-12-25T22:40:15Z",
+ "generated_at_kr": "2026-12-26 07:40 KST",
  "source": "Yahoo Finance (yfinance) 종가 · 뉴스 헤드라인 규칙 기반 분류",
  "threshold_pct": 1.5,
  "top": {
@@ -52,23 +52,23 @@
    "spark_end": "2026-12-24",
    "significant": false,
    "category": "수급/차익실현",
-   "reason": "상승 — 수급·차익실현 흐름: \"Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week\"",
+   "reason": "상승 — 수급·차익실현 흐름: \"S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT,…\"",
    "sources": [
-    {
-     "title": "Exchange-Traded Funds, Equity Futures Edge Higher Pre-Bell Thursday Amid Holiday-Shortened Week",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132645997.html",
-     "publisher": "MT Newswires",
-     "published": "2026-12-24T13:26:45Z"
-    },
     {
      "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
      "publisher": "Stocktwits",
      "published": "2026-12-24T23:48:01Z"
+    },
+    {
+     "title": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem",
+     "url": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
+     "publisher": "TIKR",
+     "published": "2026-12-25T10:02:50Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 18,
+   "news_count": 9,
    "constituents": [
     "NVDA",
     "MSFT",
@@ -129,7 +129,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 27,
+   "news_count": 21,
    "constituents": [
     "AAPL",
     "MSFT",
@@ -176,18 +176,24 @@
    "spark_start": "2026-11-27",
    "spark_end": "2026-12-24",
    "significant": false,
-   "category": "정책/관세",
-   "reason": "하락 — 정책·관세 헤드라인 영향: \"Explainer-Here's what's in the China chip curbs bill Trump will sign\"",
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback\"",
    "sources": [
     {
-     "title": "Explainer-Here's what's in the China chip curbs bill Trump will sign",
-     "url": "https://finance.yahoo.com/news/explainer-tougher-curbs-ai-chip-185447554.html",
-     "publisher": "Reuters",
-     "published": "2026-12-24T21:48:42Z"
+     "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
+     "url": "https://www.barchart.com/story/news/9437767/taiwan-semiconductor-tsm-stock-makes-a-statistical-case-for-a-comeback",
+     "publisher": "Barchart",
+     "published": "2026-12-25T13:15:02Z"
+    },
+    {
+     "title": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-loads-tsmc-stock-221006381.html",
+     "publisher": "TipRanks",
+     "published": "2026-12-24T22:10:06Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 27,
+   "news_count": 22,
    "constituents": [
     "NVDA",
     "TSM",
@@ -312,7 +318,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 27,
+   "news_count": 25,
    "constituents": [
     "LLY",
     "UNH",
@@ -431,7 +437,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 24,
+   "news_count": 25,
    "constituents": [
     "PG",
     "KO",
