@@ -2,8 +2,8 @@
  "schema": "han-sector-log/sectors@1",
  "as_of": "2026-12-24",
  "as_of_kr": "2026-12-24 (목)",
- "generated_at": "2026-12-26T22:34:35Z",
- "generated_at_kr": "2026-12-27 07:34 KST",
+ "generated_at": "2026-12-27T22:37:35Z",
+ "generated_at_kr": "2026-12-28 07:37 KST",
  "source": "Yahoo Finance (yfinance) 종가 · 뉴스 헤드라인 규칙 기반 분류",
  "threshold_pct": 1.5,
  "top": {
@@ -51,24 +51,18 @@
    "spark_start": "2026-11-27",
    "spark_end": "2026-12-24",
    "significant": false,
-   "category": "일반/확인필요",
-   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of…\"",
+   "category": "정책/관세",
+   "reason": "상승 — 정책·관세 헤드라인 영향: \"Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day\"",
    "sources": [
     {
-     "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
-     "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html",
+     "title": "Trump's index-style stocks won as his namesake brand lost $3 billion: Chart of the Day",
+     "url": "https://finance.yahoo.com/markets/article/trumps-index-style-stocks-won-as-his-namesake-brand-lost-3-billion-chart-of-the-day-140000459.html",
      "publisher": "Yahoo Finance",
-     "published": "2026-12-26T14:00:00Z"
-    },
-    {
-     "title": "'Pushing for This Is a Mistake': Hugging Face CEO Clément Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal",
-     "url": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html",
-     "publisher": "Benzinga",
-     "published": "2026-12-26T19:00:05Z"
+     "published": "2026-12-27T14:00:00Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 3,
+   "news_count": 2,
    "constituents": [
     "NVDA",
     "MSFT",
@@ -129,7 +123,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 18,
+   "news_count": 20,
    "constituents": [
     "AAPL",
     "MSFT",
@@ -176,18 +170,24 @@
    "spark_start": "2026-11-27",
    "spark_end": "2026-12-24",
    "significant": false,
-   "category": "실적/가이던스",
-   "reason": "하락 — 실적·가이던스 기대 반영: \"Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's Wh…\"",
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback\"",
    "sources": [
     {
-     "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
-     "url": "https://www.fool.com/investing/2026/12/24/taiwan-semiconductor-manufacturing-tsmc-just-posted-another-monster-month-of-sales-here-s-what-it-says-about-2027/",
-     "publisher": "Motley Fool",
-     "published": "2026-12-24T18:05:02Z"
+     "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
+     "url": "https://www.barchart.com/story/news/9437767/taiwan-semiconductor-tsm-stock-makes-a-statistical-case-for-a-comeback",
+     "publisher": "Barchart",
+     "published": "2026-12-25T13:15:02Z"
+    },
+    {
+     "title": "China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up",
+     "url": "https://finance.yahoo.com/markets/articles/china-trade-oil-outlooks-lift-111330713.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-24T11:13:30Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 23,
+   "news_count": 20,
    "constituents": [
     "NVDA",
     "TSM",
@@ -250,7 +250,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 25,
+   "news_count": 28,
    "constituents": [
     "JPM",
     "BAC",
@@ -303,16 +303,10 @@
      "url": "https://stocktwits.com/news-articles/markets/equity/vktx-gpcr-mbx-stocks-drop-this-christmas-week-as-abb-vie-raynovent-obesity-drug-deal-cools-takeover-talk/cNdldpERaJr",
      "publisher": "Stocktwits",
      "published": "2026-12-24T20:44:50Z"
-    },
-    {
-     "title": "Beyond Obesity: How Eli Lilly’s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline",
-     "url": "https://stocktwits.com/news-articles/markets/equity/beyond-obesity-how-eli-lilly-30-b-plus-acquisition-spree-is-reshaping-its-drug-pipeline/cNdlRLzRaJ8",
-     "publisher": "Stocktwits",
-     "published": "2026-12-24T18:03:19Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 26,
+   "news_count": 23,
    "constituents": [
     "LLY",
     "UNH",
@@ -374,7 +368,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 26,
+   "news_count": 24,
    "constituents": [
     "MRNA",
     "VRTX",
@@ -420,20 +414,14 @@
    "spark_start": "2026-11-27",
    "spark_end": "2026-12-24",
    "significant": false,
-   "category": "일반/확인필요",
-   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Amazon, Walmart, Netflix forced to drop endless AI customer calls\"",
+   "category": "수급/차익실현",
+   "reason": "상승 — 수급·차익실현 흐름: \"Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Probl…\"",
    "sources": [
     {
-     "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-     "url": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot",
-     "publisher": "TheStreet",
-     "published": "2026-12-25T00:00:00Z"
-    },
-    {
-     "title": "Sector Update: Consumer Stocks Higher in Afternoon Trading",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-higher-afternoon-171522584.html",
-     "publisher": "MT Newswires",
-     "published": "2026-12-24T17:15:22Z"
+     "title": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem",
+     "url": "https://www.tikr.com/blog/michael-burry-is-now-short-costco-and-apple-wall-streets-safest-stocks-have-a-valuation-problem?ref=yahoofinance&tlnk=yf-261225-gr9m6j97",
+     "publisher": "TIKR",
+     "published": "2026-12-25T10:02:50Z"
     }
    ],
    "ai_mode": "rule-based",
@@ -499,7 +487,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 24,
+   "news_count": 21,
    "constituents": [
     "XOM",
     "CVX",
