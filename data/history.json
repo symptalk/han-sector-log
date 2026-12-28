@@ -1,14 +1,14 @@
 {
  "schema": "han-sector-log/history@1",
- "updated_at": "2026-12-27T22:37:35Z",
- "as_of": "2026-12-24",
+ "updated_at": "2026-12-28T22:43:39Z",
+ "as_of": "2026-12-28",
  "threshold_pct": 1.5,
  "stats": {
-  "entries": 56,
-  "days": 20,
+  "entries": 58,
+  "days": 21,
   "first_date": "2026-11-27",
-  "last_date": "2026-12-24",
-  "with_sources": 2,
+  "last_date": "2026-12-28",
+  "with_sources": 4,
   "price_only": 54
  },
  "entries": [
@@ -871,6 +871,56 @@
    "ai_mode": "rule-based",
    "origin": "live",
    "logged_at": "2026-12-25T15:21:40Z"
+  },
+  {
+   "date": "2026-12-28",
+   "sector_id": "smh",
+   "sector": "반도체 / AI",
+   "ticker": "SMH",
+   "chg1d": 0.72,
+   "close": 451.88,
+   "significant": false,
+   "category": "실적/가이던스",
+   "reason": "상승 — 실적·가이던스 기대 반영: \"Why 2028 GOP hopefuls are 'going after Nvidia' over China chip sales\"",
+   "sources": [
+    {
+     "title": "Why 2028 GOP hopefuls are 'going after Nvidia' over China chip sales",
+     "url": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html",
+     "publisher": "Yahoo Finance Video",
+     "published": "2026-12-28T16:15:29Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "origin": "live",
+   "logged_at": "2026-12-28T22:43:39Z"
+  },
+  {
+   "date": "2026-12-28",
+   "sector_id": "xbi",
+   "sector": "바이오",
+   "ticker": "XBI",
+   "chg1d": -1.17,
+   "close": 155.3,
+   "significant": false,
+   "category": "신약/임상",
+   "reason": "하락 — 임상·FDA 뉴스 반영: \"Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says\"",
+   "sources": [
+    {
+     "title": "Moderna-Merck Cancer Vaccine Shows Potential Beyond Melanoma, Bladder Cancer, Piper Sandler Says",
+     "url": "https://stocktwits.com/news-articles/markets/equity/moderna-merck-cancer-vaccine-shows-potential-beyond-melanoma-bladder-cancer-piper-sandler-says/cNdMFHSRaaR",
+     "publisher": "Stocktwits",
+     "published": "2026-12-28T14:12:23Z"
+    },
+    {
+     "title": "The Next Moderna? This Clinical-Stage Biotech Has Breakout Potential in 2027.",
+     "url": "https://www.barchart.com/story/news/9453088/the-next-moderna-this-clinical-stage-biotech-has-breakout-potential-in-2027",
+     "publisher": "Barchart",
+     "published": "2026-12-28T14:00:03Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "origin": "live",
+   "logged_at": "2026-12-28T22:43:39Z"
   }
  ]
 }
