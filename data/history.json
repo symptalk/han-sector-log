@@ -1,14 +1,14 @@
 {
  "schema": "han-sector-log/history@1",
- "updated_at": "2026-12-28T22:43:39Z",
- "as_of": "2026-12-28",
+ "updated_at": "2026-12-29T22:37:10Z",
+ "as_of": "2026-12-29",
  "threshold_pct": 1.5,
  "stats": {
-  "entries": 58,
-  "days": 21,
+  "entries": 60,
+  "days": 22,
   "first_date": "2026-11-27",
-  "last_date": "2026-12-28",
-  "with_sources": 4,
+  "last_date": "2026-12-29",
+  "with_sources": 6,
   "price_only": 54
  },
  "entries": [
@@ -921,6 +921,62 @@
    "ai_mode": "rule-based",
    "origin": "live",
    "logged_at": "2026-12-28T22:43:39Z"
+  },
+  {
+   "date": "2026-12-29",
+   "sector_id": "smh",
+   "sector": "반도체 / AI",
+   "ticker": "SMH",
+   "chg1d": -1.74,
+   "close": 444.03,
+   "significant": true,
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026\"",
+   "sources": [
+    {
+     "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
+     "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html",
+     "publisher": "Yahoo Finance",
+     "published": "2026-12-29T17:58:55Z"
+    },
+    {
+     "title": "Elon Musk says SpaceX pays 'same price as everyone else' for Nvidia chips",
+     "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html",
+     "publisher": "Yahoo Finance",
+     "published": "2026-12-29T12:36:58Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "origin": "live",
+   "logged_at": "2026-12-29T22:37:10Z"
+  },
+  {
+   "date": "2026-12-29",
+   "sector_id": "xle",
+   "sector": "산업 / 에너지",
+   "ticker": "XLE",
+   "chg1d": 1.3,
+   "close": 63.11,
+   "significant": false,
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Sector Update: Energy Stocks Gain Late Afternoon\"",
+   "sources": [
+    {
+     "title": "Sector Update: Energy Stocks Gain Late Afternoon",
+     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-afternoon-210130758.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-29T21:01:30Z"
+    },
+    {
+     "title": "Sector Update: Energy Stocks Rise Tuesday Afternoon",
+     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-tuesday-185143561.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-29T18:51:43Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "origin": "live",
+   "logged_at": "2026-12-29T22:37:10Z"
   }
  ]
 }
