@@ -1,14 +1,14 @@
 {
  "schema": "han-sector-log/history@1",
- "updated_at": "2026-12-29T22:37:10Z",
- "as_of": "2026-12-29",
+ "updated_at": "2026-12-31T00:06:47Z",
+ "as_of": "2026-12-30",
  "threshold_pct": 1.5,
  "stats": {
-  "entries": 60,
-  "days": 22,
+  "entries": 62,
+  "days": 23,
   "first_date": "2026-11-27",
-  "last_date": "2026-12-29",
-  "with_sources": 6,
+  "last_date": "2026-12-30",
+  "with_sources": 8,
   "price_only": 54
  },
  "entries": [
@@ -977,6 +977,62 @@
    "ai_mode": "rule-based",
    "origin": "live",
    "logged_at": "2026-12-29T22:37:10Z"
+  },
+  {
+   "date": "2026-12-30",
+   "sector_id": "smh",
+   "sector": "반도체 / AI",
+   "ticker": "SMH",
+   "chg1d": -1.55,
+   "close": 437.14,
+   "significant": true,
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead\"",
+   "sources": [
+    {
+     "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+     "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
+     "publisher": "Yahoo Finance Video",
+     "published": "2026-12-30T22:05:00Z"
+    },
+    {
+     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
+     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
+     "publisher": "Yahoo Finance",
+     "published": "2026-12-30T12:59:58Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "origin": "live",
+   "logged_at": "2026-12-31T00:06:47Z"
+  },
+  {
+   "date": "2026-12-30",
+   "sector_id": "xlv",
+   "sector": "헬스케어 / 제약",
+   "ticker": "XLV",
+   "chg1d": -0.56,
+   "close": 180.7,
+   "significant": false,
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Sector Update: Healthcare Stocks Softer Late Afternoon\"",
+   "sources": [
+    {
+     "title": "Sector Update: Healthcare Stocks Softer Late Afternoon",
+     "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-softer-afternoon-205718116.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-30T20:57:18Z"
+    },
+    {
+     "title": "Sector Update: Healthcare Stocks Softer Wednesday Afternoon",
+     "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-softer-wednesday-184604549.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-30T18:46:04Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "origin": "live",
+   "logged_at": "2026-12-31T00:06:47Z"
   }
  ]
 }
