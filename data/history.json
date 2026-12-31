@@ -1,14 +1,14 @@
 {
  "schema": "han-sector-log/history@1",
- "updated_at": "2026-12-31T00:06:47Z",
- "as_of": "2026-12-30",
+ "updated_at": "2026-12-31T22:39:29Z",
+ "as_of": "2026-12-31",
  "threshold_pct": 1.5,
  "stats": {
-  "entries": 62,
-  "days": 23,
+  "entries": 64,
+  "days": 24,
   "first_date": "2026-11-27",
-  "last_date": "2026-12-30",
-  "with_sources": 8,
+  "last_date": "2026-12-31",
+  "with_sources": 10,
   "price_only": 54
  },
  "entries": [
@@ -1033,6 +1033,56 @@
    "ai_mode": "rule-based",
    "origin": "live",
    "logged_at": "2026-12-31T00:06:47Z"
+  },
+  {
+   "date": "2026-12-31",
+   "sector_id": "smh",
+   "sector": "반도체 / AI",
+   "ticker": "SMH",
+   "chg1d": -1.4,
+   "close": 431.04,
+   "significant": false,
+   "category": "수급/차익실현",
+   "reason": "하락 — 수급·차익실현 흐름: \"Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the D…\"",
+   "sources": [
+    {
+     "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+     "publisher": "Yahoo Finance",
+     "published": "2026-12-31T11:00:00Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "origin": "live",
+   "logged_at": "2026-12-31T22:39:29Z"
+  },
+  {
+   "date": "2026-12-31",
+   "sector_id": "xle",
+   "sector": "산업 / 에너지",
+   "ticker": "XLE",
+   "chg1d": 0.11,
+   "close": 62.74,
+   "significant": false,
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Sector Update: Energy Stocks Mixed Late Afternoon\"",
+   "sources": [
+    {
+     "title": "Sector Update: Energy Stocks Mixed Late Afternoon",
+     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-200037310.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-31T20:00:37Z"
+    },
+    {
+     "title": "Sector Update: Energy Stocks Edge Lower Thursday Afternoon",
+     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-182526779.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-31T18:25:26Z"
+    }
+   ],
+   "ai_mode": "rule-based",
+   "origin": "live",
+   "logged_at": "2026-12-31T22:39:29Z"
   }
  ]
 }

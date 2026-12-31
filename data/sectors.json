@@ -1,20 +1,20 @@
 {
  "schema": "han-sector-log/sectors@1",
- "as_of": "2026-12-30",
- "as_of_kr": "2026-12-30 (수)",
- "generated_at": "2026-12-31T00:06:47Z",
- "generated_at_kr": "2026-12-31 09:06 KST",
+ "as_of": "2026-12-31",
+ "as_of_kr": "2026-12-31 (목)",
+ "generated_at": "2026-12-31T22:39:29Z",
+ "generated_at_kr": "2027-01-01 07:39 KST",
  "source": "Yahoo Finance (yfinance) 종가 · 뉴스 헤드라인 규칙 기반 분류",
  "threshold_pct": 1.5,
  "top": {
-  "ticker": "XLV",
-  "name": "헬스케어 / 제약",
-  "chg1d": -0.56
+  "ticker": "XLE",
+  "name": "산업 / 에너지",
+  "chg1d": 0.11
  },
  "bottom": {
   "ticker": "SMH",
   "name": "반도체 / AI",
-  "chg1d": -1.55
+  "chg1d": -1.4
  },
  "sectors": [
   {
@@ -22,12 +22,11 @@
    "name": "S&P 500",
    "sub": "시장 기준",
    "ticker": "SPY",
-   "last": 729.61,
-   "chg1d": -0.9,
-   "chg5d": 0.12,
-   "ytd": 6.99,
+   "last": 723.41,
+   "chg1d": -0.85,
+   "chg5d": -1.5,
+   "ytd": 6.08,
    "spark": [
-    738.86,
     739.18,
     728.08,
     721.14,
@@ -46,23 +45,24 @@
     740.23,
     738.58,
     736.27,
-    729.61
+    729.61,
+    723.41
    ],
-   "spark_start": "2026-12-02",
-   "spark_end": "2026-12-30",
+   "spark_start": "2026-12-03",
+   "spark_end": "2026-12-31",
    "significant": false,
-   "category": "금리/연준",
-   "reason": "하락 — 금리·연준 기대 변화에 반응: \"S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lin…\"",
+   "category": "수급/차익실현",
+   "reason": "하락 — 수급·차익실현 흐름: \"Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the D…\"",
    "sources": [
     {
-     "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation — ANT, UBER, INTC, NVDA, SPCX In Focus",
-     "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-for-third-session-amid-broader-tech-weakness-while-fed-minutes-reveal-lingering-inflation-ant-uber-intc-nvda-spcx-in-focus/cNdzimRRaXP",
-     "publisher": "Stocktwits",
-     "published": "2026-12-30T23:51:20Z"
+     "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+     "publisher": "Yahoo Finance",
+     "published": "2026-12-31T11:00:00Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 29,
+   "news_count": 35,
    "constituents": [
     "NVDA",
     "MSFT",
@@ -77,12 +77,11 @@
    "name": "빅테크",
    "sub": "성장 · M7",
    "ticker": "XLK",
-   "last": 165.25,
-   "chg1d": -0.63,
-   "chg5d": 0.31,
-   "ytd": 14.78,
+   "last": 162.99,
+   "chg1d": -1.37,
+   "chg5d": -2.29,
+   "ytd": 13.21,
    "spark": [
-    164.07,
     167.09,
     160.81,
     157.23,
@@ -101,23 +100,24 @@
     167.56,
     167.34,
     166.3,
-    165.25
+    165.25,
+    162.99
    ],
-   "spark_start": "2026-12-02",
-   "spark_end": "2026-12-30",
+   "spark_start": "2026-12-03",
+   "spark_end": "2026-12-31",
    "significant": false,
-   "category": "실적/가이던스",
-   "reason": "하락 — 실적·가이던스 기대 반영: \"Your Apple iPhone upgrade may soon get more expensive\"",
+   "category": "수급/차익실현",
+   "reason": "하락 — 수급·차익실현 흐름: \"Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the D…\"",
    "sources": [
     {
-     "title": "Your Apple iPhone upgrade may soon get more expensive",
-     "url": "https://www.thestreet.com/investing/stocks/apple-iphone-upgrade-more-expensive-paying-samsung-more-for-mobile-dram-chips",
-     "publisher": "TheStreet",
-     "published": "2026-12-30T22:51:11Z"
+     "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+     "publisher": "Yahoo Finance",
+     "published": "2026-12-31T11:00:00Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 31,
+   "news_count": 34,
    "constituents": [
     "AAPL",
     "MSFT",
@@ -135,12 +135,11 @@
    "name": "반도체 / AI",
    "sub": "칩 · AI 인프라",
    "ticker": "SMH",
-   "last": 437.14,
-   "chg1d": -1.55,
-   "chg5d": -1.51,
-   "ytd": 21.38,
+   "last": 431.04,
+   "chg1d": -1.4,
+   "chg5d": -4.57,
+   "ytd": 19.69,
    "spark": [
-    455.42,
     469.17,
     440.79,
     423.32,
@@ -159,29 +158,24 @@
     448.65,
     451.88,
     444.03,
-    437.14
+    437.14,
+    431.04
    ],
-   "spark_start": "2026-12-02",
-   "spark_end": "2026-12-30",
-   "significant": true,
-   "category": "일반/확인필요",
-   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead\"",
+   "spark_start": "2026-12-03",
+   "spark_end": "2026-12-31",
+   "significant": false,
+   "category": "수급/차익실현",
+   "reason": "하락 — 수급·차익실현 흐름: \"Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the D…\"",
    "sources": [
     {
-     "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-     "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
-     "publisher": "Yahoo Finance Video",
-     "published": "2026-12-30T22:05:00Z"
-    },
-    {
-     "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
-     "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html",
+     "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
      "publisher": "Yahoo Finance",
-     "published": "2026-12-30T12:59:58Z"
+     "published": "2026-12-31T11:00:00Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 35,
+   "news_count": 34,
    "constituents": [
     "NVDA",
     "TSM",
@@ -198,12 +192,11 @@
    "name": "금융",
    "sub": "은행 · 브로커",
    "ticker": "XLF",
-   "last": 55.43,
+   "last": 54.9,
    "chg1d": -0.96,
-   "chg5d": 0.33,
-   "ytd": 1.21,
+   "chg5d": -1.12,
+   "ytd": 0.24,
    "spark": [
-    57.21,
     56.6,
     56.45,
     56.25,
@@ -222,23 +215,24 @@
     56.1,
     55.98,
     55.97,
-    55.43
+    55.43,
+    54.9
    ],
-   "spark_start": "2026-12-02",
-   "spark_end": "2026-12-30",
+   "spark_start": "2026-12-03",
+   "spark_end": "2026-12-31",
    "significant": false,
    "category": "실적/가이던스",
-   "reason": "하락 — 실적·가이던스 기대 반영: \"Wells Fargo revamps S&P 500 price target for 2027\"",
+   "reason": "하락 — 실적·가이던스 기대 반영: \"HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlo…\"",
    "sources": [
     {
-     "title": "Wells Fargo revamps S&P 500 price target for 2027",
-     "url": "https://www.thestreet.com/investing/stocks/wells-fargo-revamps-sp-500-price-target-2027",
-     "publisher": "TheStreet",
-     "published": "2026-12-29T19:17:00Z"
+     "title": "HOOD Stock Headed For Its First Annual Decline In 4 Years: Goldman Sachs Cuts Q4 Earnings Outlook By 4% On Lower-Than-Expected Crypto Volumes",
+     "url": "https://stocktwits.com/news-articles/markets/equity/hood-stock-headed-for-its-first-annual-decline-in-4-years/cN3bJdGRaga",
+     "publisher": "Stocktwits",
+     "published": "2026-12-31T14:06:28Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 26,
+   "news_count": 31,
    "constituents": [
     "JPM",
     "BAC",
@@ -254,12 +248,11 @@
    "name": "헬스케어 / 제약",
    "sub": "빅파마",
    "ticker": "XLV",
-   "last": 180.7,
-   "chg1d": -0.56,
-   "chg5d": 1.21,
-   "ytd": 16.73,
+   "last": 179.66,
+   "chg1d": -0.58,
+   "chg5d": -0.06,
+   "ytd": 16.06,
    "spark": [
-    183.84,
     182.52,
     185.38,
     185.34,
@@ -278,29 +271,30 @@
     181.48,
     181.35,
     181.71,
-    180.7
+    180.7,
+    179.66
    ],
-   "spark_start": "2026-12-02",
-   "spark_end": "2026-12-30",
+   "spark_start": "2026-12-03",
+   "spark_end": "2026-12-31",
    "significant": false,
    "category": "일반/확인필요",
-   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Sector Update: Healthcare Stocks Softer Late Afternoon\"",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Sector Update: Healthcare Stocks Softer Late Thursday\"",
    "sources": [
     {
-     "title": "Sector Update: Healthcare Stocks Softer Late Afternoon",
-     "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-softer-afternoon-205718116.html",
+     "title": "Sector Update: Healthcare Stocks Softer Late Thursday",
+     "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-softer-thursday-194819056.html",
      "publisher": "MT Newswires",
-     "published": "2026-12-30T20:57:18Z"
+     "published": "2026-12-31T19:48:19Z"
     },
     {
-     "title": "Sector Update: Healthcare Stocks Softer Wednesday Afternoon",
-     "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-softer-wednesday-184604549.html",
+     "title": "Sector Update: Healthcare Stocks Softer Thursday Afternoon",
+     "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-softer-thursday-182448679.html",
      "publisher": "MT Newswires",
-     "published": "2026-12-30T18:46:04Z"
+     "published": "2026-12-31T18:24:48Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 31,
+   "news_count": 25,
    "constituents": [
     "LLY",
     "UNH",
@@ -316,12 +310,11 @@
    "name": "바이오",
    "sub": "혁신제약 · 바이오텍",
    "ticker": "XBI",
-   "last": 152.63,
-   "chg1d": -1.35,
-   "chg5d": -1.85,
-   "ytd": 25.18,
+   "last": 152.01,
+   "chg1d": -0.41,
+   "chg5d": -3.26,
+   "ytd": 24.67,
    "spark": [
-    164.29,
     164.62,
     164.49,
     161.6,
@@ -340,10 +333,11 @@
     157.14,
     155.3,
     154.72,
-    152.63
+    152.63,
+    152.01
    ],
-   "spark_start": "2026-12-02",
-   "spark_end": "2026-12-30",
+   "spark_start": "2026-12-03",
+   "spark_end": "2026-12-31",
    "significant": false,
    "category": "신약/임상",
    "reason": "하락 — 임상·FDA 뉴스 반영: \"Moderna secures $1.3bn reprieve in Covid vaccine patent dispute\"",
@@ -353,16 +347,10 @@
      "url": "https://www.pharmaceutical-technology.com/news/moderna-secures-1-3bn-reprieve-in-covid-vaccine-patent-dispute/",
      "publisher": "Pharmaceutical Technology",
      "published": "2026-12-30T16:18:19Z"
-    },
-    {
-     "title": "Moderna Rises 2% as BofA Calls Its $1.3 Billion Patent Win the “Cleanest Outcome”",
-     "url": "https://www.tikr.com/blog/moderna-rises-2-as-bofa-calls-its-1-3-billion-patent-win-the-cleanest-outcome?ref=yahoofinance&tlnk=yf-261230-9q8vp4rr",
-     "publisher": "TIKR",
-     "published": "2026-12-30T16:13:47Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 13,
+   "news_count": 15,
    "constituents": [
     "MRNA",
     "VRTX",
@@ -379,12 +367,11 @@
    "name": "소비재",
    "sub": "필수소비재",
    "ticker": "XLP",
-   "last": 88.1,
-   "chg1d": -1.28,
-   "chg5d": 0.16,
-   "ytd": 13.41,
+   "last": 87.88,
+   "chg1d": -0.25,
+   "chg5d": -0.55,
+   "ytd": 13.13,
    "spark": [
-    91.67,
     91.7,
     92.62,
     92.45,
@@ -403,23 +390,30 @@
     89.01,
     89.29,
     89.24,
-    88.1
+    88.1,
+    87.88
    ],
-   "spark_start": "2026-12-02",
-   "spark_end": "2026-12-30",
+   "spark_start": "2026-12-03",
+   "spark_end": "2026-12-31",
    "significant": false,
-   "category": "실적/가이던스",
-   "reason": "하락 — 실적·가이던스 기대 반영: \"Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity\"",
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Walmart has a secret advantage in the AI race, and it's sitting in your shopping cart\"",
    "sources": [
     {
-     "title": "Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/microns-deep-discount-walmart-baffles-062513768.html",
-     "publisher": "Benzinga",
-     "published": "2026-12-30T06:25:13Z"
+     "title": "Walmart has a secret advantage in the AI race, and it's sitting in your shopping cart",
+     "url": "https://finance.yahoo.com/markets/article/walmart-has-a-secret-advantage-in-the-ai-race-and-its-sitting-in-your-shopping-cart-125613469.html",
+     "publisher": "Yahoo Finance",
+     "published": "2026-12-31T12:56:13Z"
+    },
+    {
+     "title": "The cost-of-living problem retail can solve: Fmr Walmart Intl CEO",
+     "url": "https://finance.yahoo.com/video/cost-living-problem-retail-solve-110000848.html",
+     "publisher": "Yahoo Finance Video",
+     "published": "2026-12-31T11:00:00Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 28,
+   "news_count": 27,
    "constituents": [
     "PG",
     "KO",
@@ -435,12 +429,11 @@
    "name": "산업 / 에너지",
    "sub": "오일 · 산업재",
    "ticker": "XLE",
-   "last": 62.67,
-   "chg1d": -0.7,
-   "chg5d": 1.99,
-   "ytd": 40.17,
+   "last": 62.74,
+   "chg1d": 0.11,
+   "chg5d": 1.95,
+   "ytd": 40.33,
    "spark": [
-    63.64,
     62.83,
     62.91,
     62.49,
@@ -459,29 +452,30 @@
     62.08,
     62.3,
     63.11,
-    62.67
+    62.67,
+    62.74
    ],
-   "spark_start": "2026-12-02",
-   "spark_end": "2026-12-30",
+   "spark_start": "2026-12-03",
+   "spark_end": "2026-12-31",
    "significant": false,
    "category": "일반/확인필요",
-   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Sector Update: Energy Stocks Lower in Late Afternoon Trading\"",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Sector Update: Energy Stocks Mixed Late Afternoon\"",
    "sources": [
     {
-     "title": "Sector Update: Energy Stocks Lower in Late Afternoon Trading",
-     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-lower-afternoon-210746612.html",
+     "title": "Sector Update: Energy Stocks Mixed Late Afternoon",
+     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-200037310.html",
      "publisher": "MT Newswires",
-     "published": "2026-12-30T21:07:46Z"
+     "published": "2026-12-31T20:00:37Z"
     },
     {
-     "title": "Sector Update: Energy Stocks Decline in Afternoon Trading",
-     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-afternoon-184436023.html",
+     "title": "Sector Update: Energy Stocks Edge Lower Thursday Afternoon",
+     "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-182526779.html",
      "publisher": "MT Newswires",
-     "published": "2026-12-30T18:44:36Z"
+     "published": "2026-12-31T18:25:26Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 30,
+   "news_count": 29,
    "constituents": [
     "XOM",
     "CVX",
