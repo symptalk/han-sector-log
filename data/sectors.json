@@ -2,8 +2,8 @@
  "schema": "han-sector-log/sectors@1",
  "as_of": "2026-12-31",
  "as_of_kr": "2026-12-31 (목)",
- "generated_at": "2026-12-31T22:39:29Z",
- "generated_at_kr": "2027-01-01 07:39 KST",
+ "generated_at": "2027-01-01T22:37:17Z",
+ "generated_at_kr": "2027-01-02 07:37 KST",
  "source": "Yahoo Finance (yfinance) 종가 · 뉴스 헤드라인 규칙 기반 분류",
  "threshold_pct": 1.5,
  "top": {
@@ -51,18 +51,24 @@
    "spark_start": "2026-12-03",
    "spark_end": "2026-12-31",
    "significant": false,
-   "category": "수급/차익실현",
-   "reason": "하락 — 수급·차익실현 흐름: \"Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the D…\"",
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year\"",
    "sources": [
     {
-     "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+     "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
      "publisher": "Yahoo Finance",
-     "published": "2026-12-31T11:00:00Z"
+     "published": "2027-01-01T13:00:00Z"
+    },
+    {
+     "title": "Stocks Rose Four Years Running. Should You Sell Some?",
+     "url": "https://www.trefis.com/stock/spy/articles/640966/stocks-rose-four-years-running-should-you-sell-some/2027-01-01",
+     "publisher": "Trefis",
+     "published": "2027-01-01T13:25:19Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 35,
+   "news_count": 8,
    "constituents": [
     "NVDA",
     "MSFT",
@@ -106,18 +112,24 @@
    "spark_start": "2026-12-03",
    "spark_end": "2026-12-31",
    "significant": false,
-   "category": "수급/차익실현",
-   "reason": "하락 — 수급·차익실현 흐름: \"Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the D…\"",
+   "category": "일반/확인필요",
+   "reason": "뚜렷한 단일 원인은 확인 안 됨 · 관련 헤드라인 — \"Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year\"",
    "sources": [
     {
-     "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+     "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html",
      "publisher": "Yahoo Finance",
-     "published": "2026-12-31T11:00:00Z"
+     "published": "2027-01-01T13:00:00Z"
+    },
+    {
+     "title": "Sector Update: Tech Stocks Fall Late Afternoon",
+     "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-194944330.html",
+     "publisher": "MT Newswires",
+     "published": "2026-12-31T19:49:44Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 34,
+   "news_count": 24,
    "constituents": [
     "AAPL",
     "MSFT",
@@ -164,18 +176,18 @@
    "spark_start": "2026-12-03",
    "spark_end": "2026-12-31",
    "significant": false,
-   "category": "수급/차익실현",
-   "reason": "하락 — 수급·차익실현 흐름: \"Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the D…\"",
+   "category": "금리/연준",
+   "reason": "하락 — 금리·연준 기대 변화에 반응: \"The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%\"",
    "sources": [
     {
-     "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-     "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
-     "publisher": "Yahoo Finance",
-     "published": "2026-12-31T11:00:00Z"
+     "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+     "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/",
+     "publisher": "24/7 Wall St.",
+     "published": "2026-12-31T17:32:07Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 34,
+   "news_count": 24,
    "constituents": [
     "NVDA",
     "TSM",
@@ -294,7 +306,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 25,
+   "news_count": 33,
    "constituents": [
     "LLY",
     "UNH",
@@ -339,18 +351,24 @@
    "spark_start": "2026-12-03",
    "spark_end": "2026-12-31",
    "significant": false,
-   "category": "신약/임상",
-   "reason": "하락 — 임상·FDA 뉴스 반영: \"Moderna secures $1.3bn reprieve in Covid vaccine patent dispute\"",
+   "category": "실적/가이던스",
+   "reason": "하락 — 실적·가이던스 기대 반영: \"Ken Fisher and 7 Other Big Funds Bought Gilead Sciences Last Quarter, While 5 Sold. Who’s Right?\"",
    "sources": [
     {
-     "title": "Moderna secures $1.3bn reprieve in Covid vaccine patent dispute",
-     "url": "https://www.pharmaceutical-technology.com/news/moderna-secures-1-3bn-reprieve-in-covid-vaccine-patent-dispute/",
-     "publisher": "Pharmaceutical Technology",
-     "published": "2026-12-30T16:18:19Z"
+     "title": "Ken Fisher and 7 Other Big Funds Bought Gilead Sciences Last Quarter, While 5 Sold. Who’s Right?",
+     "url": "https://www.tikr.com/blog/ken-fisher-and-7-other-big-funds-bought-gilead-sciences-last-quarter-while-5-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-vh8849mm",
+     "publisher": "TIKR",
+     "published": "2026-12-31T15:21:33Z"
+    },
+    {
+     "title": "Can Trodelvy and Zenddmya Strengthen GILD's Oncology Outlook?",
+     "url": "https://finance.yahoo.com/healthcare/articles/trodelvy-zenddmya-strengthen-gilds-oncology-165600249.html",
+     "publisher": "Zacks",
+     "published": "2026-12-31T16:56:00Z"
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 15,
+   "news_count": 12,
    "constituents": [
     "MRNA",
     "VRTX",
@@ -413,7 +431,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 27,
+   "news_count": 30,
    "constituents": [
     "PG",
     "KO",
@@ -475,7 +493,7 @@
     }
    ],
    "ai_mode": "rule-based",
-   "news_count": 29,
+   "news_count": 28,
    "constituents": [
     "XOM",
     "CVX",
